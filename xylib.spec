@@ -10,6 +10,11 @@ License:	LGPLv2
 Group:		System/Libraries
 Url:		https://www.unipress.waw.pl/fityk/xylib/
 Source0:	https://github.com/wojdyr/xylib/releases/download/v%{version}/xylib-%{version}.tar.bz2
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	boost-devel
 BuildRequires:	zlib-devel
 BuildRequires:	bzip2-devel
