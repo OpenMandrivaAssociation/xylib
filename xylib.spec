@@ -8,7 +8,7 @@ Release:	1
 Summary:	A C++ x-y data reading library
 License:	LGPLv2
 Group:		System/Libraries
-Url:		https://www.unipress.waw.pl/fityk/xylib/
+Url:		https://github.com/wojdyr/xylib
 Source0:	https://github.com/wojdyr/xylib/releases/download/v%{version}/xylib-%{version}.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
